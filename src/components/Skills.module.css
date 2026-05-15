@@ -1,0 +1,146 @@
+.skills {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 5rem 2rem;
+  position: relative;
+  z-index: 3;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.title {
+  font-family: var(--mono);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #000000;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.skillGroup {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.skillGroup:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 24px rgba(0, 229, 160, 0.12);
+}
+
+.groupName {
+  font-family: var(--mono);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.skillTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid;
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.skillGreen {
+  background-color: rgba(0, 229, 160, 0.1);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.skillGreen:hover {
+  background-color: rgba(0, 229, 160, 0.2);
+  box-shadow: 0 0 16px rgba(0, 229, 160, 0.2);
+}
+
+.skillCyan {
+  background-color: rgba(0, 180, 216, 0.1);
+  border-color: var(--accent2);
+  color: var(--accent2);
+}
+
+.skillCyan:hover {
+  background-color: rgba(0, 180, 216, 0.2);
+  box-shadow: 0 0 16px rgba(0, 180, 216, 0.2);
+}
+
+.skillPurple {
+  background-color: rgba(124, 58, 237, 0.1);
+  border-color: var(--accent3);
+  color: var(--accent3);
+}
+
+.skillPurple:hover {
+  background-color: rgba(124, 58, 237, 0.2);
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.2);
+}
+
+@media (max-width: 768px) {
+  .skills {
+    padding: 3rem 1.5rem;
+  }
+
+  .title {
+    font-size: 1.875rem;
+  }
+
+  .skillsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .skills {
+    padding: 2rem 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .skillGroup {
+    padding: 1.5rem;
+  }
+
+  .groupName {
+    font-size: 1rem;
+  }
+
+  .skill {
+    font-size: 0.7rem;
+    padding: 0.4rem 0.75rem;
+  }
+}

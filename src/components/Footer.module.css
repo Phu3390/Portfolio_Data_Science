@@ -1,0 +1,50 @@
+.footer {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.95) 100%);
+  border-top: 1px solid #e0e0e0;
+  padding: 2rem 2rem;
+  position: relative;
+  z-index: 3;
+}
+
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content p {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: #333333;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.content p:first-child {
+  margin-bottom: 0.25rem;
+}
+
+.accent {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #333333;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    padding: 1.5rem 1rem;
+  }
+
+  .content p {
+    font-size: 0.75rem;
+  }
+
+  .subtitle {
+    font-size: 0.7rem;
+  }
+}
